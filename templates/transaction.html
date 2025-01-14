@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+
+{% block title %}Deposite{% endblock title %}
+
+{% block body %}
+<main>
+    <section class="sec-regi">
+        <div class="container">
+            <h1>Transaction History</h1>
+            <hr><br>
+            <table style="width:100%">
+                <tbody>
+                <tr>
+                  <th>Date</th>
+                  <th>Sender</th>
+                  <th>Receiver</th> 
+                  <th>Amount</th>
+                </tr>
+                {% for trans in transaction %}
+                <tr>
+                  <td>{{trans.date}}</td>
+                  <td>{{trans.sender}}</td>
+                  <td>{{trans.receiver}}</td>
+                  <td>{{trans.amount}}</td>
+                </tr>
+                {% endfor %}
+              </tbody>
+            </table>
+        </div>
+    </section>
+</main>
+{% endblock body %}

@@ -1,0 +1,24 @@
+{% extends 'base.html' %} {% block title %}Home{% endblock title %}
+ {% block body %}
+<main>
+  <section class="sec-index">
+    <div class="bg-img">
+      <img src="/static/images/bg.jpg" alt="" />
+    </div>
+    <div class="bg-btn">
+      {% if user.is_superuser %}
+      <a href="/sendmoney">Sendmoney</a>
+      <a href="/withdraw">Withdraw</a>
+      <a href="/deposite">Deposite</a>
+      <a href="/transaction">Transaction</a>
+      <a href="/admin">Admin Panel</a>
+      {% else %}
+      <a href="/sendmoney">Sendmoney</a>
+      <a href="/withdraw">Withdraw</a>
+      <a href="/deposite">Deposite</a>
+      <a href="/transaction">Transaction</a>
+      {% endif %}
+    </div>
+  </section>
+</main>
+{% endblock body %}

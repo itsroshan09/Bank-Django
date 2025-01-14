@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Index</title>
+    <style>
+      body {
+        background-image: url("/hello/static/images/bankbg.avif");
+        background-repeat: no-repeat;
+        background-size: cover;
+      }
+
+      .sec-index {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        height: 100vh;
+      }
+
+      .bg-img {
+        margin-bottom: 20px;
+      }
+
+      .bg-img img {
+        max-width: 100%;
+      }
+
+      .bg-btn {
+        display: flex;
+        flex-direction: column;
+        text-decoration: none;
+
+        justify-content: center;
+        margin-right: 20px;
+      }
+
+      .bg-btn button {
+        width: 28vw;
+        height: 3vw;
+        margin-top: 30px;
+        margin-left: 100px;
+        background-color: #5db3e7;
+        border: none;
+        text-decoration: none;
+        color: white;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        font-size: 16px;
+        cursor: pointer;
+        padding: 10px 20px;
+        border-radius: 100px;
+        transition: background-color 0.3s ease;
+      }
+
+      a {
+        text-decoration: none;
+      }
+
+      .bg-btn button:hover {
+        background-color: #b8f4f8;
+      }
+    </style>
+  </head>
+
+  <body>
+    <section class="sec-index">
+      <div class="bg-img">
+        <img src="/static/images/bg.jpg" alt="" />
+      </div>
+      <div class="bg-btn">
+        <button>
+          <a href="/hello/templates/sendmoney.html">Send Money</a>
+        </button>
+        <button><a href="/hello/templates/withdraw.html">Withdraw</a></button>
+        <button><a href="/hello/templates/deposite.html">Deposit</a></button>
+        <button>
+          <a href="/hello/templates/transaction.html">Transaction</a>
+        </button>
+        <button><a href="/hello/templates/">Admin Panel</a></button>
+      </div>
+    </section>
+  </body>
+</html>
